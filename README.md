@@ -116,8 +116,8 @@ See also "Troubleshooting > Be honest and direct"
 
 ## 🕰 Working Hours
 
-My usual working hours are 9am-5pm [MST/MDT](https://dateful.com/convert/mst-mdt-mountain-time?t=9am&tz2=UTC), Monday-Friday.
+My usual working hours are 9am-5pm [EST/EDT](https://dateful.com/convert/est-edt-eastern-time?t=9am&tz2=UTC), Monday-Friday.
 
-I'm based in Denver, CO, USA (UTC-07:00). I'm not a morning person, but my most productive hours are 10am-1pm.
+I'm based in Stowe, VT, USA (UTC-05:00). I'm not a morning person, but my most productive hours are 10am-1pm.
 
 If I'm out-of-office, chances are I'm not going to see or reply to your message. I often use out-of-office time to step away from software (see also: [my contribution graph on weekends](https://github.com/eliperkins)) and spend time letting my brain think about other problems.
